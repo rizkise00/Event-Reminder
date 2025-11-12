@@ -38,8 +38,8 @@ CREATE DATABASE event_reminder;
 
 The `.env` file is already configured with:
 - Database: event_reminder
-- Username: postgres
-- Password: 091022
+- Username: your_username
+- Password: your_password
 - Host: localhost:5432
 
 ### 3. Install PHP Dependencies
